@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Second Lock</string>
+    <string name="service_description">Kilit ekranına ikinci bir sayfa ekler. Cihaz kilitliyken sağ kenarda küçük bir tutamaç görünür; sayfayı açmak için tutamaçtan sola kaydır. Servis ekranı okumaz, tuş veya PIN girişini yakalamaz ve cihazın kilidini açmaz.</string>
+    <string name="status_connected">Servis: AÇIK</string>
+    <string name="status_enabled">Servis: ayarlarda açık, henüz bağlı değil</string>
+    <string name="status_off">Servis: KAPALI</string>
+    <string name="how_to">Servisi aç, cihazı kilitle, sonra sağ kenardaki tutamaçtan sola kaydır.</string>
+    <string name="open_accessibility">Erişilebilirlik ayarlarını aç</string>
+    <string name="open_app_info">Uygulama bilgisi (\"Kısıtlanmış ayar\" uyarısı için)</string>
+    <string name="log_title">Son 50 olay</string>
+    <string name="log_empty">(olay yok)</string>
+    <string name="log_clear">Temizle</string>
+    <string name="page_close">Kapat</string>
+    <string name="page_placeholder">Sayfanın içeriği buraya gelecek</string>
+</resources>

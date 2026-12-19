@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Second Lock</string>
+    <string name="service_description">Adds a second page to the lock screen. While the device is locked, a small handle appears on the right edge; swipe left from it to open the page. The service does not read the screen, does not capture keys or PIN input, and does not unlock the device.</string>
+    <string name="status_connected">Service: ON</string>
+    <string name="status_enabled">Service: enabled, not connected yet</string>
+    <string name="status_off">Service: OFF</string>
+    <string name="how_to">Turn on the service, lock the device, then swipe left from the handle on the right edge.</string>
+    <string name="open_accessibility">Open accessibility settings</string>
+    <string name="open_app_info">App info (for the \"Restricted setting\" warning)</string>
+    <string name="log_title">Last 50 events</string>
+    <string name="log_empty">(no events)</string>
+    <string name="log_clear">Clear</string>
+    <string name="page_close">Close</string>
+    <string name="page_placeholder">Your page goes here</string>
+</resources>

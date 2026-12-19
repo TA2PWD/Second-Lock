@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Minimal on purpose: no event types, no window content, no key filtering, no gestures.
+  The service exists only because its overlay windows can appear above the lock screen.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/service_description"
+    android:isAccessibilityTool="false"
+    android:settingsActivity="com.ta2pwd.secondlock.MainActivity" />
