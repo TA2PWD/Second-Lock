@@ -1,21 +1,23 @@
-# Second Lock
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg"><img src=".github/assets/banner-light.svg" width="100%" alt="Second Lock: swipe left from the handle on the right edge of the lock screen, and your own page slides in"></picture>
 
-A second lock screen page for Android that you design yourself.
+Second Lock adds a second page to the lock screen of an Android phone or tablet. Your normal lock screen stays as it is. While the device is locked, a small handle appears on the right edge. Swipe left from it and a full-screen page slides in over the lock screen. Swipe right to go back.
 
-Your normal lock screen stays as it is. While the device is locked, a small handle appears on the
-right edge. Swipe left from it and a full-screen page slides in over the lock screen. Swipe right
-to go back.
+This repository is the base: it provides the page and the gestures, and shows a clock as a placeholder. Make your own copy and put whatever you want on the page.
 
-This repository is the base: it provides the page and the gestures, and shows a clock as a
-placeholder. Make your own copy and put whatever you want on the page.
+<p><a href="#make-your-own-version"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/own-dark.svg"><img src=".github/assets/own-light.svg" height="44" alt="Make your own"></picture></a><a href="#build-and-install"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/build-dark.svg"><img src=".github/assets/build-light.svg" height="44" alt="Build and install"></picture></a><a href="#security"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/security-dark.svg"><img src=".github/assets/security-light.svg" height="44" alt="Security"></picture></a></p>
 
 - Plain Kotlin and Android Views, no third-party libraries, no root
 - Android 12 or newer (`minSdk` 31)
 - No permissions besides the accessibility service
 
-> **Status:** early. The approach was proven with a prototype on a Samsung Galaxy A16 (Android 17,
-> One UI). This cleaned-up version builds, but has not been tested on a device yet. Rotation and
-> tablet support are untested.
+> [!NOTE]
+> This is early work. The approach was proven with a prototype on a Samsung Galaxy A16 (Android 17, One UI). This cleaned-up version builds, but has not been tested on a device yet. Rotation and tablet support are untested.
+
+## What could be on it
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/idea-list-dark.svg"><img src=".github/assets/idea-list-light.svg" width="33.33%" alt="An example page: a shopping list"></picture><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/idea-departures-dark.svg"><img src=".github/assets/idea-departures-light.svg" width="33.33%" alt="An example page: the next departures"></picture><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/idea-servers-dark.svg"><img src=".github/assets/idea-servers-light.svg" width="33.33%" alt="An example page: the status of your servers"></picture></p>
+
+These are only ideas, and none of them is included. The page is a normal Android view, so it can show what an app can show. There is no keyboard on it, because it never takes focus.
 
 ## Build and install
 
